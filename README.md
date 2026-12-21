@@ -25,8 +25,8 @@ Most-starred repositories, rebuilt every Monday.
 <!-- TRACKLIST:START -->
 01. **[LMS](https://github.com/rafifhardjaa/LMS)** — ★ 2 · TypeScript
 02. **[Al-amin](https://github.com/rafifhardjaa/Al-amin)** — ★ 2 · SCSS
-03. **[TeaMusic](https://github.com/rafifhardjaa/TeaMusic)** — ★ 1 · TypeScript
-04. **[mySite](https://github.com/rafifhardjaa/mySite)** — ★ 1 · Astro
+03. **[mySite](https://github.com/rafifhardjaa/mySite)** — ★ 1 · Astro
+04. **[TeaMusic](https://github.com/rafifhardjaa/TeaMusic)** — ★ 1 · TypeScript
 05. **[PidApple](https://github.com/rafifhardjaa/PidApple)** — ★ 1 · Svelte
 06. **[SdkAds](https://github.com/rafifhardjaa/SdkAds)** — ★ 1 · TypeScript
 07. **[Raibanimelist](https://github.com/rafifhardjaa/Raibanimelist)** — ★ 1 · TypeScript
